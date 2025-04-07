@@ -1,4 +1,4 @@
-# The Nexus Project
+# Vehicle Management System
 
 Welcome to the documentation wiki for the Industry Java project. This wiki outlines the design, development, and integration processes for our JavaFX-based client-side application. Below are the key sections of our documentation:
 
