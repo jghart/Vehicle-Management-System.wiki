@@ -20,11 +20,23 @@ This section covers database integration and testing strategies.
 ## Testing Plan
 - **CRUD Operations**:
   - Insert: Add new customer
-  - Update: Modify appointment time
-  - Delete: Remove canceled appointment
-  - Read: Display customer list
+  - Update: Modify users
+  - Delete: Remove a customer
+  - Read: Display vehicle list
 - **Evidence**: Screenshots of successful operations
-*(Insert screenshots or logs here)*
+
+-Updating the users using stored procedure
+![image](https://github.com/user-attachments/assets/e0a36f7a-f1bb-44ab-b214-bd96ac529f98)
+
+-Reading of vehicles
+![image](https://github.com/user-attachments/assets/84133689-ae15-45b3-b296-eb6db0e55ce9)
+
+-Insertion of customers using stored procedure
+![image](https://github.com/user-attachments/assets/871b65ec-cd45-4903-af82-d152f020b7db)
+
+-Deletion of customers using stored procedure
+![image](https://github.com/user-attachments/assets/6f15e277-03e6-412a-99f2-a63a29691aa3)
+
 
 ## System Integration
 - Frontend sends requests via Hibernate to Oracle database
