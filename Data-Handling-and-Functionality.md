@@ -1,5 +1,3 @@
-# Data Handling & Functionality
-
 This section describes data validation, implemented modules, and core operations.
 
 ## Data Validation Rules
