@@ -26,8 +26,9 @@ This section outlines the design of the JavaFX frontend application.
 ![image](https://github.com/user-attachments/assets/b1923be7-6383-4f17-a3ab-18b5d8174ed9)
 - **Reports**: Invoice summaries
 
-
 - **Customer Module**: Form fields for name, contact, vehicle details
+![image](https://github.com/user-attachments/assets/af5361f4-86de-4173-b622-e5e0d2c0d123)
+
 - **Appointment Module**:
 ![image](https://github.com/user-attachments/assets/3a97b9f8-0e5a-46da-9143-d1aea98b640d)
 
