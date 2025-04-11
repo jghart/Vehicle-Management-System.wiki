@@ -3,7 +3,7 @@ This section describes data validation, implemented modules, and core operations
 ## Data Validation Rules
 - **Username**: String, max 20 characters
 - **Customer Name**: String, max 50 characters
-- **Appointment Date**: Date, must be future date
+- **Appointment Date**: Date
 
 ## Implemented Functionality Modules
 - **User Login/Logout**: Authentication with username/password
