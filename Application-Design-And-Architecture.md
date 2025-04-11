@@ -17,6 +17,8 @@ This section outlines the design of the JavaFX frontend application.
 ![image](https://github.com/user-attachments/assets/3abc6665-7b1b-4a3c-8d49-dadb88dbd663)
 ![image](https://github.com/user-attachments/assets/eff5e4f3-03e2-41ba-ae74-a86fd1c09c36)
 
+-- **Revenue Report Generation**: The generation of the report is made from the admin dashboard from the invoice tab
+![WhatsApp Image 2025-04-11 at 01 05 44_725eca2d](https://github.com/user-attachments/assets/604f2321-6860-4875-ac5b-e01678d23aeb)
 
 
 -- **Sales Rep Dashboard**: In the sales representative dashboard we have there is the customers, vehicles, appointments, invoices and Log Out 
@@ -24,7 +26,6 @@ This section outlines the design of the JavaFX frontend application.
 
 -- **Mechanic Dashboard**: In the mechanic dashboard there is the presence of the appointments, inventory and Log Out.
 ![image](https://github.com/user-attachments/assets/b1923be7-6383-4f17-a3ab-18b5d8174ed9)
-- **Reports**: Invoice summaries
 
 - **Customer Module**: Form fields for name, contact, vehicle details
 ![image](https://github.com/user-attachments/assets/af5361f4-86de-4173-b622-e5e0d2c0d123)
@@ -35,8 +36,9 @@ This section outlines the design of the JavaFX frontend application.
 - **Invoice Module**: TableView for items, total cost display
 ![image](https://github.com/user-attachments/assets/cdfca96d-e42b-41c8-b1d6-c60989d60652)
 
--**Ivoice PDF**: PDF Generation for the invoice
+-**Invoice PDF**: PDF Generation for the invoice
 ![WhatsApp Image 2025-04-11 at 01 05 22_ed48cd52](https://github.com/user-attachments/assets/9698d77e-7e01-4bee-80df-77deebe18e93)
+![WhatsApp Image 2025-04-11 at 01 05 44_725eca2d](https://github.com/user-attachments/assets/fb15e4fb-72da-4cc9-9b57-5f91ea69cbdd)
 
 
 ## Navigation Flow
