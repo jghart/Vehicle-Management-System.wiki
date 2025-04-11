@@ -9,6 +9,8 @@ This section covers database integration and testing strategies.
 - **Entities**: User, Customer, Vehicle, Appointment, Invoice
 - **DAO Layer**: CRUD operations via Hibernate sessions
 - **Example Mapping**: Customer (id, name, contact) → Oracle "customers" table
+![image](https://github.com/user-attachments/assets/29bd1b10-c8f1-4133-8fec-ef822b975da3)
+
 
 ## Java Class to Table Mapping
 - `Customer.java` → `customers` table
