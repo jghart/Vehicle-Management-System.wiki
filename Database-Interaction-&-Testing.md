@@ -12,8 +12,14 @@ This section covers database integration and testing strategies.
 
 ## Java Class to Table Mapping
 - `Customer.java` → `customers` table
+![image](https://github.com/user-attachments/assets/03526f03-f6c5-4f27-bc2a-6be6b298ab24)
+
 - `Appointment.java` → `appointments` table
+![image](https://github.com/user-attachments/assets/e45e5576-9b56-431b-b564-a9068a92ffdf)
+
 - `Invoice.java` → `invoices` table
+![image](https://github.com/user-attachments/assets/05ecd404-ed91-42c4-883d-2aaad50e219f)
+
 
 ## Testing Plan
 - **CRUD Operations**:
