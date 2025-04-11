@@ -1,5 +1,3 @@
-# Application Design & Architecture
-
 This section outlines the design of the JavaFX frontend application.
 
 ## GUI Layout Mockups
