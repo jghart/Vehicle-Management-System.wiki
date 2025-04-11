@@ -33,6 +33,11 @@ This section outlines the design of the JavaFX frontend application.
 ![image](https://github.com/user-attachments/assets/3a97b9f8-0e5a-46da-9143-d1aea98b640d)
 
 - **Invoice Module**: TableView for items, total cost display
+![image](https://github.com/user-attachments/assets/cdfca96d-e42b-41c8-b1d6-c60989d60652)
+
+-**Ivoice PDF**: PDF Generation for the invoice
+![WhatsApp Image 2025-04-11 at 01 05 22_ed48cd52](https://github.com/user-attachments/assets/9698d77e-7e01-4bee-80df-77deebe18e93)
+
 
 ## Navigation Flow
 - Login → Dashboard
