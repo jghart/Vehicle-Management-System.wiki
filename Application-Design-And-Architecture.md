@@ -26,10 +26,6 @@ This section outlines the design of the JavaFX frontend application.
 ![image](https://github.com/user-attachments/assets/b1923be7-6383-4f17-a3ab-18b5d8174ed9)
 - **Reports**: Invoice summaries
 
-## Component Interaction Diagram
-- **GUI Elements**: Buttons, TextFields, Tables
-- **Controllers**: Handle user input and update views
-- **Services**: Business logic and database calls
 
 - **Customer Module**: Form fields for name, contact, vehicle details
 - **Appointment Module**:
@@ -37,13 +33,8 @@ This section outlines the design of the JavaFX frontend application.
 
 - **Invoice Module**: TableView for items, total cost display
 
-## Module Layouts
-- **Customer**: GridPane with labeled fields
-- **Appointment**: BorderPane with form and confirmation section
-- **Service**: ListView of available services
-- **Invoice**: VBox with itemized list and summary
-
 ## Navigation Flow
 - Login → Dashboard
+![image](https://github.com/user-attachments/assets/af02b2b0-d6c3-42e4-8637-734b55c2eb83)
 - Dashboard → Customer Registration
 ![image](https://github.com/user-attachments/assets/89babf7b-7532-49e8-8d1d-fef5dd53d2a6)
