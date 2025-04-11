@@ -1,8 +1,6 @@
 
 ---
 
-### Page 5: Database Interaction & Testing
-```markdown
 # Database Interaction & Testing
 
 This section covers database integration and testing strategies.
